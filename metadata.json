@@ -1,0 +1,6 @@
+{
+  "name": "Win11 Pro Launcher for Android",
+  "description": "An ultra-realistic Windows 11 Pro desktop launcher experience for Android smartphones featuring a start menu, taskbar, file manager, windowed multitasking, and rich customization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
